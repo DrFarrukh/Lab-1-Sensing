@@ -1,0 +1,16 @@
+{
+	"name": "PlatformIO Environment",
+	"build": {"dockerfile": "../Dockerfile"},
+	"runArgs": [
+		"--privileged",
+		"--device=/dev/ttyACM0:/dev/ttyACM0"
+	],
+	"customizations": {
+		"vscode": {
+			"extensions": [
+				"platformio.platformio-ide"
+			]
+		}
+	},
+	"remoteUser": "root"
+}
